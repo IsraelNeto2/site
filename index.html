@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Cartão ON 24x7 - landing page desenvolvida em HTML, CSS e JavaScript." />
+    <title>Cartão ON 24x7</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#inicio" aria-label="Cartão ON 24x7 - voltar ao topo">
+            <img class="brand-mark" src="imgs/logoCARtao%20on.jpg" alt="Cartão ON" />
+          </a>
+
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span class="sr-only">Abrir menu</span>
+          </button>
+
+          <nav class="site-nav" id="site-nav">
+            <a href="#inicio">Início</a>
+            <a href="#beneficios">Benefícios</a>
+            <a href="#como-funciona">Como funciona</a>
+            <a href="#planos">Planos</a>
+            <a href="#rede">Rede credenciada</a>
+            <a href="#duvidas">Dúvidas</a>
+            <a class="nav-cta" href="#contato">Quero meu cartão</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero section" id="inicio">
+          <div class="container hero-grid">
+            <div class="hero-copy reveal">
+              <h1>Sua saúde sempre <span>ON</span>, 24 horas por dia, 7 dias por semana.</h1>
+              <p>
+                Consultas, telemedicina, exames e benefícios com economia, praticidade e atendimento quando você mais precisa.
+              </p>
+
+              <div class="hero-actions">
+                <a class="button button-primary" href="https://wa.me/5544988177739?text=Ol%C3%A1%21%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Cart%C3%A3o%20ON" target="_blank" rel="noopener">Quero meu cartão</a>
+                <a class="button button-secondary" href="https://wa.me/5544988177739?text=Ol%C3%A1%21%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Cart%C3%A3o%20ON" target="_blank" rel="noopener">Falar no WhatsApp</a>
+              </div>
+
+              <ul class="hero-points" aria-label="Destaques do cartão">
+                <li><strong>24h</strong><span>Atendimento</span></li>
+                <li><strong>Sem carência</strong><span>Para usar</span></li>
+                <li><strong>20+</strong><span>Especialidades</span></li>
+                <li><strong>Rede</strong><span>Credenciada</span></li>
+              </ul>
+            </div>
+
+            <div class="hero-visual reveal" aria-hidden="true">
+              <img src="imgs/img%20fundo%20header.jpg" alt="" loading="eager" />
+            </div>
+          </div>
+        </section>
+
+        <section class="highlights section">
+          <div class="container highlight-row reveal">
+            <article>
+              <span class="highlight-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3 12h18" /></svg></span>
+              <h3>Atendimento 24 horas</h3>
+            </article>
+            <article>
+              <span class="highlight-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M8 12h8M12 8v8" /></svg></span>
+              <h3>Sem carência para usar</h3>
+            </article>
+            <article>
+              <span class="highlight-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4v6c0 5-3.5 7.9-8 8-4.5-.1-8-3-8-8V7z" /></svg></span>
+              <h3>Economia de verdade</h3>
+            </article>
+            <article>
+              <span class="highlight-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M8 20V9l4-4 4 4v11" /></svg></span>
+              <h3>Rede credenciada</h3>
+            </article>
+            <article>
+              <span class="highlight-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4 21c1.7-4 5.1-6 8-6s6.3 2 8 6" /></svg></span>
+              <h3>Para você e sua família</h3>
+            </article>
+          </div>
+        </section>
+
+        <section class="benefits section" id="beneficios">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow center">Muito mais que descontos</p>
+              <h2>Benefícios que fazem a diferença!</h2>
+              <span class="section-rule"></span>
+            </div>
+
+            <div class="benefit-grid">
+              <article class="benefit-card reveal">
+                <span class="benefit-badge">$</span>
+                <h3>Consultas com preços acessíveis</h3>
+                <p>Mais de 20 especialidades para cuidar da sua rotina com praticidade.</p>
+              </article>
+              <article class="benefit-card reveal">
+                <span class="benefit-badge">24h</span>
+                <h3>Telemedicina 24 horas</h3>
+                <p>Atendimento online quando você precisar, sem complicação.</p>
+              </article>
+              <article class="benefit-card reveal">
+                <span class="benefit-badge">%</span>
+                <h3>Exames com desconto</h3>
+                <p>Laboratórios, imagem e outros exames com condições especiais.</p>
+              </article>
+              <article class="benefit-card reveal">
+                <span class="benefit-badge">+</span>
+                <h3>Farmácias parceiras</h3>
+                <p>Descontos em medicamentos e itens de cuidado diário.</p>
+              </article>
+              <article class="benefit-card reveal">
+                <span class="benefit-badge">⌂</span>
+                <h3>Clínicas e profissionais</h3>
+                <p>Rede credenciada qualificada para diferentes necessidades.</p>
+              </article>
+              <article class="benefit-card reveal">
+                <span class="benefit-badge">❤</span>
+                <h3>Benefícios exclusivos</h3>
+                <p>Vantagens em diversos estabelecimentos e serviços.</p>
+              </article>
+            </div>
+
+            <div class="contact-banner reveal" id="contato">
+              <div class="contact-banner-copy">
+                <a class="contact-tag" href="https://wa.me/5544988177739?text=Ol%C3%A1%21%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Cart%C3%A3o%20ON" target="_blank" rel="noopener">Entre em contato</a>
+                <h3>Consultas, telemedicina, exames e vantagens com mais economia, agilidade e cuidado sempre que você precisar.</h3>
+                <p>
+                  Uma solução simples para quem quer atendimento, previsibilidade de custos e apoio para o dia a dia.
+                </p>
+              </div>
+              <div class="contact-banner-visual" aria-hidden="true">
+                <div class="video-call-frame">
+                  <img src="imgs/Camada%206.jpg" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="how section" id="como-funciona">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow center">Passo a passo</p>
+              <h2>Como funciona? É simples!</h2>
+            </div>
+
+            <div class="steps-grid">
+              <article class="step-card reveal">
+                <span class="step-index">1</span>
+                <h3>Escolha o plano ideal</h3>
+                <p>Encontre a opção que melhor atende você e sua família.</p>
+              </article>
+              <article class="step-card reveal">
+                <span class="step-index">2</span>
+                <h3>Faça seu cadastro</h3>
+                <p>Preencha seus dados e siga para a contratação online.</p>
+              </article>
+              <article class="step-card reveal">
+                <span class="step-index">3</span>
+                <h3>Receba a confirmação</h3>
+                <p>Ative seu cartão e comece a usar os benefícios.</p>
+              </article>
+              <article class="step-card reveal">
+                <span class="step-index">4</span>
+                <h3>Use quando precisar</h3>
+                <p>Tenha atendimento, descontos e rede credenciada à disposição.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="plans section" id="planos">
+          <div class="container plans-grid reveal">
+            <div class="plans-list-card">
+              <ul>
+                <li>Consultas com desconto</li>
+                <li>Telemedicina 24h</li>
+                <li>Exames com desconto</li>
+                <li>Rede credenciada</li>
+                <li>Atendimento prioritário</li>
+                <li>Benefícios exclusivos</li>
+                <li>Sem carência e sem burocracia</li>
+              </ul>
+              <a class="button button-primary button-inline" href="https://wa.me/5544988177739?text=Ol%C3%A1%21%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Cart%C3%A3o%20ON" target="_blank" rel="noopener">Entre em contato</a>
+            </div>
+
+            <div class="pricing-card">
+              <div>
+                <p class="eyebrow">A partir de</p>
+                <h2><span>R$</span>59,<small>90</small></h2>
+              </div>
+              <ul class="pricing-points">
+                <li>Sem carência</li>
+                <li>Sem burocracia</li>
+                <li>Atendimento humanizado</li>
+              </ul>
+              <a class="button button-primary" href="https://wa.me/5544988177739?text=Ol%C3%A1%21%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Cart%C3%A3o%20ON" target="_blank" rel="noopener">Quero meu cartão</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="testimonials section" id="rede">
+          <div class="container">
+            <div class="section-heading reveal">
+              <h2>Quem usa, <span>recomenda!</span></h2>
+            </div>
+
+            <div class="testimonial-row">
+              <article class="testimonial-card reveal">
+                <p class="testimonial-quote">O cartão me ajudou muito! Consigo consultar com facilidade e os descontos em exames são ótimos.</p>
+                <div class="testimonial-rating" aria-label="Avaliação de 5 estrelas">★★★★★</div>
+                <div class="testimonial-footer">
+                  <img class="testimonial-avatar" src="imgs/Juliana.jpg" alt="Juliana M." />
+                  <div class="testimonial-meta">
+                    <strong>Juliana M.</strong>
+                    <span>Sarandi - PR</span>
+                  </div>
+                </div>
+              </article>
+              <article class="testimonial-card reveal">
+                <p class="testimonial-quote">Uso a telemedicina sempre que preciso e o atendimento é excelente, mesmo online!</p>
+                <div class="testimonial-rating" aria-label="Avaliação de 5 estrelas">★★★★★</div>
+                <div class="testimonial-footer">
+                  <img class="testimonial-avatar" src="imgs/Carlos.jpg" alt="Carlos A." />
+                  <div class="testimonial-meta">
+                    <strong>Carlos A.</strong>
+                    <span>Maringá - PR</span>
+                  </div>
+                </div>
+              </article>
+              <article class="testimonial-card reveal">
+                <p class="testimonial-quote">Minha família inteira usa. É prático, econômico e o suporte é rápido!</p>
+                <div class="testimonial-rating" aria-label="Avaliação de 5 estrelas">★★★★★</div>
+                <div class="testimonial-footer">
+                  <img class="testimonial-avatar" src="imgs/Fernanda.jpg" alt="Fernanda R." />
+                  <div class="testimonial-meta">
+                    <strong>Fernanda R.</strong>
+                    <span>Sarandi - PR</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="final-cta section" id="duvidas">
+          <div class="container final-grid reveal">
+            <div class="final-copy">
+              <h2>Fique <span>ON 24/7</span> com o cuidado que você merece.</h2>
+              <p>Tenha acesso a consultas, telemedicina, exames e benefícios reais em uma experiência feita para facilitar a rotina.</p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="https://wa.me/5544988177739?text=Ol%C3%A1%21%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Cart%C3%A3o%20ON" target="_blank" rel="noopener">Quero meu cartão agora</a>
+                <a class="button button-secondary" href="https://wa.me/5544988177739?text=Ol%C3%A1%21%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20Cart%C3%A3o%20ON" target="_blank" rel="noopener">Falar no WhatsApp</a>
+              </div>
+            </div>
+            <div class="final-visual" aria-hidden="true">
+              <figure class="final-photo-card final-photo-card-primary">
+                <img src="imgs/Camada%202.jpg" alt="" />
+              </figure>
+              <figure class="final-photo-card final-photo-card-secondary">
+                <img src="imgs/Camada%201.jpg" alt="" />
+              </figure>
+              <div class="final-badge">
+                <img src="imgs/mask.jpg" alt="" />
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div>
+            <a class="brand footer-brand" href="#inicio">
+              <img class="brand-mark" src="imgs/logoCARtao%20on.jpg" alt="Cartão ON" />
+            </a>
+            <p>Saúde sempre disponível, 24 horas por dia, 7 dias na semana.</p>
+            <p class="contact-phone"><a href="tel:+5544988177739">(44) 9 8817-7739</a></p>
+          </div>
+          <div>
+            <h3>Institucional</h3>
+            <a href="#inicio">Sobre nós</a>
+            <a href="#beneficios">Benefícios</a>
+            <a href="#planos">Planos</a>
+            <a href="#rede">Rede credenciada</a>
+          </div>
+          <div>
+            <h3>Atendimento</h3>
+            <a href="#duvidas">Dúvidas frequentes</a>
+            <a href="#contato">Fale conosco</a>
+            <a href="#duvidas">Política de privacidade</a>
+            <a href="#duvidas">Termos de uso</a>
+          </div>
+          <div>
+            <h3>Siga-nos</h3>
+            <div class="social-row" aria-label="Redes sociais">
+              <a href="#" aria-label="Instagram">
+                <img src="imgs/instagram.png" alt="Instagram" />
+              </a>
+              <a href="https://www.facebook.com/profile.php?id=61590726962582" aria-label="Facebook" target="_blank" rel="noopener">
+                <img src="imgs/facebook.png" alt="Facebook" />
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bar">© 2026 Cartão ON 24x7. Todos os direitos reservados.</div>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
